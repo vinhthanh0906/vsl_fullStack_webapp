@@ -1,2 +1,5 @@
-# vsl_fullStack_webapp
-Source code of SignViet webapp
+# web_app_vsl
+Testing performance of vsl model deployment
+
+
+conda activate vsl_web
